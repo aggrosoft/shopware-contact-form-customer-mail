@@ -17,6 +17,16 @@
             "homepage": "https://github.com/aggrosoft/shopware-contact-form-customer-mail",
             "releases": [
                 {
+                    "version": "4.0.2",
+                    "shopware": "~6.7.0",
+                    "php": "^8.2.0",
+                    "downloadUrl": "https://github.com/aggrosoft/shopware-contact-form-customer-mail/releases/download/v4.0.2/AggroContactFormSenderMailPlugin-4.0.2.zip",
+                    "sha256": "d6f396e6f2a5c90d9fc1dffc651af202c008f865bdfaba0bfdbd5d3a1b532929",
+                    "releasedAt": "2026-11-28T16:26:16+00:00",
+                    "security": false,
+                    "changelogUrl": "https://github.com/aggrosoft/shopware-contact-form-customer-mail/releases/tag/v4.0.2"
+                },
+                {
                     "version": "4.0.1",
                     "shopware": "~6.7.0",
                     "php": "~8.2.0 || ~8.3.0 || ~8.4.0",
