@@ -1,6 +1,6 @@
 {
   "name": "aggrosoft/shopware-contact-form-customer-mail",
-  "description": "Use the customer email submitted through the Shopware contact form as the reply-to address",
+  "description": "Use the customer email address as Reply-To in Shopware contact form messages.",
   "type": "shopware-platform-plugin",
   "license": "MIT",
   "version": "4.0.2",

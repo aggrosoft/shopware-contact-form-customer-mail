@@ -17,7 +17,7 @@ class MailBeforeValidateSubscriber implements EventSubscriberInterface
     public function onMailBeforeValidateEvent(MailBeforeValidateEvent $event)
     {
         $data = $event->getTemplateData();
-        if( isset($data['contactFormData']) && isset($data['contactFormData']['email']) ){
+        if (isset($data['contactFormData']) && isset($data['contactFormData']['email'])) {
             $event->addData('replyTo', $data['contactFormData']['email']);
         }
     }
