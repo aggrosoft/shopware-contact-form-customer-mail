@@ -1,0 +1,70 @@
+{
+    "version": 1,
+    "slug": "kontaktformular-kundenmail",
+    "requiresSeed": false,
+    "title": {
+        "de-DE": "Kontaktformular Kundenmail",
+        "en-GB": "Contact Form Customer Mail"
+    },
+    "description": {
+        "de-DE": "Antworte aus deinem Mailprogramm direkt an die Adresse aus dem Shopware-Kontaktformular.",
+        "en-GB": "Reply from your mail client directly to the address entered in the Shopware contact form."
+    },
+    "overview": [
+        {
+            "de-DE": "Das Plugin setzt für die E-Mail aus dem Standard-Kontaktformular einen Antwortempfänger. Schreibt eine Kundin ihre Adresse ins Feld „E-Mail“, ist diese Adresse bei „Antworten“ bereits ausgewählt.",
+            "en-GB": "The plugin adds a reply address to mail from the standard contact form. When a customer enters their address in the email field, your mail client selects it when you click Reply."
+        }
+    ],
+    "settings": [
+        {
+            "label": {
+                "de-DE": "Antwortadresse",
+                "en-GB": "Reply-To address"
+            },
+            "effect": {
+                "de-DE": "Die Adresse aus dem Formular wird als Reply-To übernommen. Der in Shopware konfigurierte Absender wird weiterhin für die Zustellung verwendet.",
+                "en-GB": "The address entered in the form becomes Reply-To. The sender configured in Shopware is still used to deliver the message."
+            }
+        },
+        {
+            "label": {
+                "de-DE": "Einrichtung",
+                "en-GB": "Setup"
+            },
+            "effect": {
+                "de-DE": "Die Funktion greift beim aktiven Plugin für das Shopware-Standardformular. Empfänger und Vorlage der Kontaktmail verwaltest du weiter in Shopware.",
+                "en-GB": "The active plugin applies to the standard Shopware form. You still manage the recipient and message template in Shopware."
+            }
+        }
+    ],
+    "scenarios": [
+        {
+            "title": {
+                "de-DE": "Das verwendete E-Mail-Feld ansehen",
+                "en-GB": "Find the email field used as Reply-To"
+            },
+            "action": {
+                "de-DE": "Kontaktformular im Demo-Shop öffnen",
+                "en-GB": "Open the demo contact form"
+            },
+            "steps": [
+                {
+                    "de-DE": "Öffne das Kontaktformular und suche das Feld „E-Mail“.",
+                    "en-GB": "Open the form and find the Email field."
+                },
+                {
+                    "de-DE": "Beispiel: Steht dort kundin@example.invalid, lautet die Antwortadresse der regulär versendeten Kontaktmail kundin@example.invalid. Das Beispiel lässt sich direkt auf der Seite nachvollziehen.",
+                    "en-GB": "For example, entering customer@example.invalid makes that the reply address for a normally delivered contact email. You can follow the example directly on the form."
+                }
+            ],
+            "result": {
+                "de-DE": "Beim Antworten auf eine echte Kontaktmail ist die eingegebene Kundenadresse bereits als Empfänger gewählt.",
+                "en-GB": "When replying to an actual contact email, the customer’s address is selected as the recipient."
+            },
+            "target": {
+                "type": "contact-form"
+            }
+        }
+    ]
+}
